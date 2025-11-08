@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<juegos>
+    <juego>
+        <titulo>The Legend of Zelda: Tears of the Kingdom</titulo>
+        <plataforma>Nintendo Switch</plataforma>
+        <genero>Aventura</genero>
+        <anio>2023</anio>
+        <estado>Precintado</estado>
+        <edicion>Standard</edicion>
+        <precio>59.90</precio>
+    </juego>
+    <juego>
+        <titulo>God of War Ragnarök</titulo>
+        <plataforma>PS5</plataforma>
+        <genero>Accion</genero>
+        <anio>2022</anio>
+        <estado>Usado</estado>
+        <edicion>Coleccionista</edicion>
+        <precio>79.00</precio>
+    </juego>
+    <juego>
+        <titulo>Starfield</titulo>
+        <plataforma>PC</plataforma>
+        <genero>RPG</genero>
+        <anio>2023</anio>
+        <estado>Nuevo</estado>
+        <edicion>Premium</edicion>
+        <precio>69.99</precio>
+    </juego>
+</juegos>

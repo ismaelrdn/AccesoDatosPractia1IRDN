@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<juegos>
+  <juego>
+    <titulo>Super Mario Odyssey</titulo>
+    <plataforma>Nintendo Switch</plataforma>
+    <genero>Plataformas</genero>
+    <año>2017</año>
+    <desarrollador>Nintendo EPD</desarrollador>
+    <editor>Nintendo</editor>
+    <esEdicionEspecial>false</esEdicionEspecial>
+    <estado>Nuevo</estado>
+    <valorEstimado>49.99</valorEstimado>
+    <notas>Incluye caja original.</notas>
+  </juego>
+  <juego>
+    <titulo>The Last of Us Part II</titulo>
+    <plataforma>PS4</plataforma>
+    <genero>Acción</genero>
+    <año>2020</año>
+    <desarrollador>Naughty Dog</desarrollador>
+    <editor>Sony</editor>
+    <esEdicionEspecial>true</esEdicionEspecial>
+    <estado>Usado</estado>
+    <valorEstimado>35.0</valorEstimado>
+    <notas>Con manual y funda metálica.</notas>
+  </juego>
+  <juego>
+    <titulo>Halo Infinite</titulo>
+    <plataforma>Xbox Series X</plataforma>
+    <genero>FPS</genero>
+    <año>2021</año>
+    <desarrollador>343 Industries</desarrollador>
+    <editor>Microsoft</editor>
+    <esEdicionEspecial>false</esEdicionEspecial>
+    <estado>Nuevo</estado>
+    <valorEstimado>59.99</valorEstimado>
+    <notas>Primera edición de lanzamiento.</notas>
+  </juego>
+  <juego>
+    <titulo>Elden Ring</titulo>
+    <plataforma>PC</plataforma>
+    <genero>RPG</genero>
+    <año>2022</año>
+    <desarrollador>FromSoftware</desarrollador>
+    <editor>Bandai Namco</editor>
+    <esEdicionEspecial>true</esEdicionEspecial>
+    <estado>Precintado</estado>
+    <valorEstimado>69.95</valorEstimado>
+    <notas>Versión coleccionista con mapa.</notas>
+  </juego>
+  <juego>
+    <titulo>Spider-Man 2</titulo>
+    <plataforma>PS5</plataforma>
+    <genero>Acción</genero>
+    <año>2023</año>
+    <desarrollador>Insomniac Games</desarrollador>
+    <editor>Sony</editor>
+    <esEdicionEspecial>false</esEdicionEspecial>
+    <estado>Nuevo</estado>
+    <valorEstimado>74.99</valorEstimado>
+    <notas>Incluye DLC de traje exclusivo.</notas>
+  </juego>
+  <juego>
+    <titulo>The Legend of Zelda: Tears of the Kingdom</titulo>
+    <plataforma>Nintendo Switch</plataforma>
+    <genero>Aventura</genero>
+    <año>0</año>
+    <desarrollador/>
+    <editor/>
+    <esEdicionEspecial>false</esEdicionEspecial>
+    <estado>Precintado</estado>
+    <valorEstimado>0.0</valorEstimado>
+    <notas/>
+  </juego>
+  <juego>
+    <titulo>God of War Ragnarök</titulo>
+    <plataforma>PS5</plataforma>
+    <genero>Accion</genero>
+    <año>0</año>
+    <desarrollador/>
+    <editor/>
+    <esEdicionEspecial>false</esEdicionEspecial>
+    <estado>Usado</estado>
+    <valorEstimado>0.0</valorEstimado>
+    <notas/>
+  </juego>
+  <juego>
+    <titulo>Starfield</titulo>
+    <plataforma>PC</plataforma>
+    <genero>RPG</genero>
+    <año>0</año>
+    <desarrollador/>
+    <editor/>
+    <esEdicionEspecial>false</esEdicionEspecial>
+    <estado>Nuevo</estado>
+    <valorEstimado>0.0</valorEstimado>
+    <notas/>
+  </juego>
+</juegos>
